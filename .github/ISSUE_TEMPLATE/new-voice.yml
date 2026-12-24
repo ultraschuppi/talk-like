@@ -1,0 +1,41 @@
+name: New voice
+description: Suggest a voice. No code needed. Deutsch geht auch.
+title: "voice: "
+body:
+  - type: input
+    id: who
+    attributes:
+      label: Who or what is it?
+      placeholder: A pirate who has seen too many deployments
+    validations:
+      required: true
+  - type: textarea
+    id: sound
+    attributes:
+      label: How does it sound?
+      description: Sentence length, favourite words, what it is annoyed by, which language.
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Three sentences it could say
+      description: Made up by you. No quotes from books, films or songs, no private messages.
+    validations:
+      required: true
+  - type: dropdown
+    id: build
+    attributes:
+      label: Do you want to build it yourself?
+      options:
+        - "Yes"
+        - "No, somebody else can take it"
+    validations:
+      required: true
+  - type: checkboxes
+    id: limits
+    attributes:
+      label: Limits
+      options:
+        - label: If this is a real private person, it is me or they agreed.
+          required: true

@@ -23,9 +23,8 @@ actions and incidents.
 
 ## Add a voice
 
-Copy a folder in `plugins/`, rename it, rewrite its `SKILL.md` and `plugin.json`, and add it
-to `.claude-plugin/marketplace.json`. Write your own examples: no private messages, no
-quotes from books or films.
+Got a voice in mind? Open a "New voice" issue, or clone the repo, start `claude` and run
+`/new-voice`. The format and the few limits are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Disclaimer
 
