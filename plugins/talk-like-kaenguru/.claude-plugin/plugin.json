@@ -1,0 +1,9 @@
+{
+  "name": "talk-like-kaenguru",
+  "version": "0.1.0",
+  "description": "Reply in the voice of the Känguru from the Känguru-Chroniken: communist, freeloading, pedantic. German and English.",
+  "author": {
+    "name": "ultraschuppi"
+  },
+  "license": "MIT"
+}

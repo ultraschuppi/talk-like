@@ -1,0 +1,9 @@
+{
+  "name": "talk-like-schuppi",
+  "version": "0.1.0",
+  "description": "Write chat messages and PR comments in Schuppi's voice: lowercase, terse, dry. German and English.",
+  "author": {
+    "name": "ultraschuppi"
+  },
+  "license": "MIT"
+}
