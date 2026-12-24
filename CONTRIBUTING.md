@@ -1,21 +1,40 @@
 # Contributing
 
-New voices are welcome: characters, types, dialects, yourself. Any language works, one is
-enough. Issues and pull requests can be in German or English.
+New voices are welcome: characters, types, dialects, yourself. A voice can speak any language,
+one is enough. Everything around it is in English: issues, pull requests, docs and the
+instructions in `SKILL.md`. Only the examples and trigger phrases are in the voice's language.
 
-## Three ways in
+## Add a voice
 
-1. **Just an idea.** Open a "New voice" issue. No git, no code.
-2. **With Claude.** Clone or fork the repo, start `claude` in it and run `/new-voice`. It asks a few
-   questions and builds the plugin.
-3. **By hand.**
-   ```
-   python3 scripts/new_voice.py pirate "Talks like a pirate who has seen too many deployments."
-   ```
-   Replace every TODO in the new `SKILL.md`, add a row to the README table, run
-   `python3 scripts/check.py`, open a pull request.
+**With Claude:** fork and clone the repo, start `claude` in it, run `/new-voice`. It asks a few
+questions, builds the plugin and tests it.
 
-Try a voice before you send it: `claude --plugin-dir plugins/talk-like-<name>`
+**By hand** (needs Python 3, nothing to install):
+
+1. `python3 scripts/new_voice.py pirate "Talks like a pirate who has seen too many deployments."`
+2. Replace every TODO in the new `SKILL.md`.
+3. Add a row to the table in `README.md`.
+4. `python3 scripts/check.py`
+5. Try it: `claude --plugin-dir plugins/talk-like-pirate`, then say "pirate mode".
+6. Open a pull request with one sample reply.
+
+**No time?** Open a "New voice" issue, somebody else can build it.
+
+## Change a voice
+
+Edit its `SKILL.md`, raise `version` in its `plugin.json` (otherwise users do not get the
+update), then do steps 4 to 6.
+
+## Where things are
+
+| Path | What it is |
+| --- | --- |
+| `plugins/talk-like-<name>/skills/talk-like-<name>/SKILL.md` | the voice itself |
+| `plugins/talk-like-<name>/.claude-plugin/plugin.json` | name, version, description |
+| `.claude-plugin/marketplace.json` | list of all voices |
+| `template/SKILL.md` | starting point for new voices |
+| `scripts/` | `new_voice.py` creates a voice, `check.py` checks the format (also in CI) |
+| `.claude/skills/new-voice/` | the `/new-voice` command |
 
 ## The format
 
@@ -29,17 +48,15 @@ Every voice has these five sections. The rest is yours: order, humour, extra sec
 | `## Examples` | at least five, written by you |
 | `## Drop the voice` | plain language for security warnings, destructive actions, incidents and people in trouble |
 
-The description in the header names the trigger, like `"pirate mode"`. If two voices are
-on, the last one switched on wins.
-
-Each plugin is installed on its own, so its `SKILL.md` has to contain all its rules. Links to
-files outside the plugin do not work. When you change an existing voice, raise the version in its
-`plugin.json`.
+The description in the header names the trigger, like `"pirate mode"`. If two voices are on, the
+last one switched on wins. Each plugin is installed on its own, so its `SKILL.md` must contain all
+its rules and cannot link to files outside the plugin.
 
 ## Limits
 
 - **Real private people** only with their consent. Best case, they submit themselves.
-- **Public figures** only as an obvious parody of style, with no invented statements that could pass as real.
+- **Public figures** only as an obvious parody of style, with no invented statements that could
+  pass as real.
 - **No private messages and no internal names**, not even your own company's.
 - **No quotes** from books, films, shows or songs. Imitate the attitude, write new lines.
 - **No voices that mock people** for origin, disability, religion, gender or similar.

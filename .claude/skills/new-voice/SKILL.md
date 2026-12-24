@@ -1,11 +1,11 @@
 ---
 name: new-voice
-description: Create a new talk-like voice in this repository by interviewing the user, then scaffolding, writing and testing the plugin. Use when the user wants to add, contribute or create a voice, or says "new voice", "neue stimme" or "/new-voice".
+description: Create a new talk-like voice in this repository by interviewing the user, then scaffolding, writing and testing the plugin. Use when the user wants to add, contribute or create a voice, or says "new voice" or "/new-voice".
 ---
 
 # new voice
 
-Turn an idea into a finished plugin in `plugins/`. Speak the user's language, the files' instructions are in English, the examples in the language of the voice. Read `CONTRIBUTING.md` first: its limits apply to everything you write.
+Turn an idea into a finished plugin in `plugins/`. Talk to the user in their language. Everything in the files is in English, except examples and trigger phrases, which are in the language of the voice. Read `CONTRIBUTING.md` first: its limits apply to everything you write.
 
 ## 1. Interview
 
@@ -31,7 +31,7 @@ If the user says "just do it", decide the rest yourself and list your assumption
 1. Pick a short slug: lowercase, hyphens, no umlauts (`kaenguru`).
 2. Run `python3 scripts/new_voice.py <slug> "<one-sentence description>"`.
 3. Replace every TODO in the new `SKILL.md`. Add sections of its own where the voice needs them, for example "Who it is" or "Rage". Keep the required ones.
-4. If people would naturally say another trigger ("känguru mode"), add it to the description and to Scope.
+4. If people would naturally say another trigger in the language of the voice, add it to the description and to Scope.
 5. Add a row to the table in `README.md`.
 
 What makes a voice good:

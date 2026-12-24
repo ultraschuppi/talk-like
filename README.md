@@ -1,37 +1,49 @@
 # talk-like
 
-Writing voices as Claude Code skills. Each voice is its own plugin and works in German and
-English.
+Give Claude Code a voice. Each voice is a small plugin that changes how Claude talks to you,
+not what it knows: facts, commands and links stay exact.
 
-| Plugin | Voice | Turn on | Turn off |
-| --- | --- | --- | --- |
-| `talk-like-kaenguru` | the communist Känguru from the Känguru-Chroniken | "känguru mode", "kangaroo mode" | "stop känguru", "stop kangaroo" |
-| `talk-like-schuppi` | lowercase, terse, annoyed at CI | "schuppi mode" | "stop schuppi" |
+> **You:** kangaroo mode: why does my git push get rejected as non-fast-forward?
+>
+> **Claude:** "Rejected." By a server. And you just accept that kind of authority? The remote
+> branch has commits your local branch doesn't, so pushing would throw them away. [...]
+
+## Voices
+
+| Plugin | Voice | Languages | Turn on | Turn off |
+| --- | --- | --- | --- | --- |
+| `talk-like-kaenguru` | the communist kangaroo from *The Kangaroo Chronicles* | English, German | "kangaroo mode" | "stop kangaroo" |
+| `talk-like-schuppi` | a developer: lowercase, terse, annoyed at CI | English, German | "schuppi mode" | "stop schuppi" |
 
 ## Install
+
+In Claude Code, add the marketplace once, then install the voices you want:
 
 ```
 /plugin marketplace add ultraschuppi/talk-like
 /plugin install talk-like-kaenguru@talk-like
-/plugin install talk-like-schuppi@talk-like
 /reload-plugins
 ```
 
-The voices apply to chat replies, Slack drafts and PR comments. They do not apply to code,
-commit messages, PR descriptions or docs, and they pause for security warnings, destructive
-actions and incidents.
+Update with `/plugin marketplace update talk-like`, remove with
+`/plugin uninstall talk-like-kaenguru@talk-like`.
 
-## Add a voice
+## Use
 
-Got a voice in mind? Open a "New voice" issue, or clone the repo, start `claude` and run
-`/new-voice`. The format and the few limits are in [CONTRIBUTING.md](CONTRIBUTING.md).
+- Say the "turn on" phrase. The voice stays on until you turn it off or say "normal mode".
+- Or ask for one text: "write this PR comment in kangaroo mode".
+- Voices apply to chat replies, Slack drafts and PR comments, not to code, commit messages,
+  PR descriptions or docs.
+- They pause for security warnings, destructive actions and incidents.
+
+## Add or change a voice
+
+- **Just an idea?** Open a "New voice" issue.
+- **Build it with Claude:** clone the repo, start `claude` in it and run `/new-voice`.
+- **By hand:** see [CONTRIBUTING.md](CONTRIBUTING.md) for the format, the limits and how to test.
 
 ## Disclaimer
 
 `talk-like-kaenguru` is an unofficial fan project, not affiliated with or endorsed by
 Marc-Uwe Kling or his publishers. The character belongs to its author. The skill contains no
-text from the books. The MIT license covers only the contents of this repository.
-
-## License
-
-[MIT](LICENSE)
+text from the books. The [MIT license](LICENSE) covers only the contents of this repository.

@@ -1,7 +1,7 @@
 {
   "name": "talk-like-schuppi",
-  "version": "0.2.0",
-  "description": "Write chat messages and PR comments in Schuppi's voice: lowercase, terse, dry. German and English.",
+  "version": "0.2.1",
+  "description": "Write chat messages and PR comments in Schuppi's voice: lowercase, terse, dry. English and German.",
   "author": {
     "name": "ultraschuppi"
   },

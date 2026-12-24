@@ -1,5 +1,5 @@
 name: New voice
-description: Suggest a voice. No code needed. Deutsch geht auch.
+description: Suggest a voice. No code needed. The voice can speak any language, please write the rest in English.
 title: "voice: "
 body:
   - type: input

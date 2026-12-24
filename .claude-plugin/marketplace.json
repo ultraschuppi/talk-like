@@ -1,20 +1,20 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "talk-like",
-  "description": "Writing voices as Claude Code skills.",
+  "description": "Voices for Claude Code, one plugin each.",
   "owner": {
     "name": "ultraschuppi"
   },
   "plugins": [
     {
       "name": "talk-like-kaenguru",
-      "description": "Reply in the voice of the Känguru from the Känguru-Chroniken: communist, freeloading, pedantic. German and English.",
+      "description": "Reply in the voice of the communist kangaroo from The Kangaroo Chronicles (Känguru-Chroniken): freeloading, pedantic, never at fault. English and German.",
       "source": "./plugins/talk-like-kaenguru",
       "category": "productivity"
     },
     {
       "name": "talk-like-schuppi",
-      "description": "Write chat messages and PR comments in Schuppi's voice: lowercase, terse, dry. German and English.",
+      "description": "Write chat messages and PR comments in Schuppi's voice: lowercase, terse, dry. English and German.",
       "source": "./plugins/talk-like-schuppi",
       "category": "productivity"
     }
